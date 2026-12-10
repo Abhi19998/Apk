@@ -1,0 +1,43 @@
+<Project Sdk="Microsoft.NET.Sdk.WindowsDesktop">
+  <PropertyGroup>
+    <AssemblyName>MegSoft_Global</AssemblyName>
+    <GenerateAssemblyInfo>False</GenerateAssemblyInfo>
+    <OutputType>WinExe</OutputType>
+    <UseWindowsForms>True</UseWindowsForms>
+    <TargetFramework>net48</TargetFramework>
+    <PlatformTarget>x86</PlatformTarget>
+  </PropertyGroup>
+  <PropertyGroup>
+    <LangVersion>12.0</LangVersion>
+    <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationIcon>app.ico</ApplicationIcon>
+    <RootNamespace />
+  </PropertyGroup>
+  <ItemGroup>
+    <None Remove="MegSoft.Iocomp.Instrumentation.WF35.Common.dll" />
+    <None Remove="MegSoft.Iocomp.Instrumentation.WF35.Plot.dll" />
+    <None Remove="MegSoft.IocompCuver.dll" />
+    <None Remove="MegSoft_Global.exe.licenses" />
+    <EmbeddedResource Include="MegSoft.Iocomp.Instrumentation.WF35.Common.dll" LogicalName="MegSoft.Iocomp.Instrumentation.WF35.Common.dll" />
+    <EmbeddedResource Include="MegSoft.Iocomp.Instrumentation.WF35.Plot.dll" LogicalName="MegSoft.Iocomp.Instrumentation.WF35.Plot.dll" />
+    <EmbeddedResource Include="MegSoft.IocompCuver.dll" LogicalName="MegSoft.IocompCuver.dll" />
+    <EmbeddedResource Include="MegSoft_Global.exe.licenses" LogicalName="MegSoft_Global.exe.licenses" />
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="Iocomp.Instrumentation.WF35.Plot" />
+    <Reference Include="System.Data">
+      <HintPath>../../../../opt/dotnet/shared/Microsoft.NETCore.App/8.0.31/System.Data.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Xml">
+      <HintPath>../../../../opt/dotnet/shared/Microsoft.NETCore.App/8.0.31/System.Xml.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Management" />
+    <Reference Include="System.Core">
+      <HintPath>../../../../opt/dotnet/shared/Microsoft.NETCore.App/8.0.31/System.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.VisualBasic" />
+    <Reference Include="Iocomp.Instrumentation.WF35.Common" />
+  </ItemGroup>
+</Project>
